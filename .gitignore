@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+package-lock.json
+
+PROJECT_OVERVIEW.md
+QUICKSTART.md
+RUNNING_INSTRUCTIONS.md
+SUBMISSION_CHECKLIST.md
+SUBMISSION.md
+DEPLOYMENT.md
+
+.claude/
